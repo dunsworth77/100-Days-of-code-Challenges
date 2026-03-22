@@ -1,0 +1,3 @@
+# Only required when running Day_5_Hangman on the Replit platform.
+# Replace clear() with os.system("clear") to run locally.
+replit
